@@ -1,0 +1,52 @@
+ html, body{
+    height: 100%;
+    /* margin: 0%; */
+    border: 10px groove rgb(248, 247, 240);
+    background-color:  #193d0a;
+background: radial-gradient(circle,rgba(25, 61, 10, 1) 0%, rgba(52, 117, 41, 1) 100%);
+}
+h1{
+    text-transform: lowercase;
+    text-shadow: 20px 10px rgb(82, 161, 82);
+    background-image:url(images.jpg) ;
+    color: rgb(237, 240, 243);
+    font-family: Algerian;
+    font-size: 50px;
+    font-style: italic;
+    text-decoration: underline
+}
+div.a{
+    text-transform:capitalize;
+    font-family: Elephant;
+    color: rgb(249, 249, 250);
+}
+div.b{
+    text-transform: uppercase;
+    font-family: Forte;
+    color: rgb(240, 248, 255);
+}
+div.c{
+    text-transform: lowercase;
+    font-family: Agency FB;
+    color: aliceblue;
+    font-weight: bolder;
+}
+div.d{
+   text-decoration: line-through;
+    font-family: Andalus;
+    color: aliceblue;
+    font-weight: bold;
+}
+div.e{
+    text-shadow: 5px 4px black ;
+    font-family: Bookman Old Style;
+    color: aliceblue;
+    font-weight: bold;
+}
+a:link{
+    color:deeppink;
+    text-decoration: none;
+}
+a:visited{
+    color: rgb(219, 230, 159);
+}
